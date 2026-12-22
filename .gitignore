@@ -1,0 +1,15 @@
+# dados pessoais
+*.db
+*.db.parcial
+*.xlsx
+.venv/
+*.log
+
+# gerados
+__pycache__/
+.pytest_cache/
+.env*
+.vercel/
+graphify-out/
+*.pdf
+*.zip

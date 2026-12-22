@@ -1,0 +1,6 @@
+{
+  "outputDirectory": "vazio",
+  "regions": ["gru1"],
+  "functions": { "api/index.py": { "includeFiles": "{web,financas}/**" } },
+  "rewrites": [{ "source": "/(.*)", "destination": "/api/index?_p=/$1" }]
+}

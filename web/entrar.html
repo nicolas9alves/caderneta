@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="claro" data-letra="normal">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Entrar · Caderneta</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="/fontes/fontes.css" />
+    <link rel="stylesheet" href="/app.css" />
+    <script type="module" src="/js/entrar.js"></script>
+  </head>
+  <body class="tela-entrar">
+    <main>
+      <h1>Caderneta</h1>
+      <form id="entrar">
+        <label>Usuário<input name="usuario" autocomplete="username" autocapitalize="none" required /></label>
+        <label>Senha<input name="senha" type="password" autocomplete="current-password" required /></label>
+        <p id="erro" role="alert"></p>
+        <button class="botao principal">Entrar</button>
+      </form>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="pt-BR" data-tema="claro" data-letra="normal">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="token" content="{{TOKEN}}" />
+    <title>Caderneta</title>
+    <link rel="icon" href="data:," />
+    <link rel="preload" href="/fontes/atkinson-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fontes/bricolage-latin.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/fontes/fontes.css" />
+    <link rel="stylesheet" href="/app.css" />
+    <script src="/js/tema.js"></script>
+    <script type="module" src="/js/app.js"></script>
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+
+    <header class="topo">
+      <button
+        type="button"
+        id="botao-menu"
+        class="botao discreto so-icone"
+        aria-label="Menu"
+        aria-expanded="false"
+        aria-controls="lateral"
+      ></button>
+      <p id="topo-titulo">Caderneta</p>
+      <div id="novo-topo"></div>
+    </header>
+
+    <div id="veu" class="veu"></div>
+
+    <nav id="lateral" class="lateral" aria-label="Menu principal">
+      <a class="marca" href="#/painel">
+        <span>Caderneta</span>
+      </a>
+      <div id="novo-lateral"></div>
+      <ul id="menu"></ul>
+    </nav>
+
+    <div class="pagina">
+      <p id="sem-contato" class="sem-contato" role="alert" hidden>
+        O programa não está respondendo. Feche esta janela e abra o programa de novo.
+      </p>
+      <main id="conteudo" tabindex="-1"></main>
+    </div>
+
+    <div id="avisos" class="avisos" aria-live="polite"></div>
+    <div id="impressao" aria-hidden="true"></div>
+
+    <noscript><p>Este programa precisa de JavaScript ligado.</p></noscript>
+  </body>
+</html>
