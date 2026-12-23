@@ -89,10 +89,6 @@ As 12 telas também passaram no axe-core, no computador e no celular, sem falhas
 - Na nuvem, os pedidos são atendidos um de cada vez. Serve para uso pessoal, não para muitas pessoas.
 - O que a outra pessoa paga nas despesas divididas conta como entrada do mês.
 
-## Uso de IA
-
-Usei o Claude Code como ferramenta de desenvolvimento.
-
 ## Autor
 
 Nícolas Alves. Licença [MIT](LICENSE). As fontes Atkinson Hyperlegible Next e Bricolage Grotesque usam a licença SIL OFL, em `web/fontes`.
