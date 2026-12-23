@@ -17,10 +17,10 @@ from urllib.parse import quote
 import pytest
 
 import exemplo
-from financas import api, db, nuvem, servidor
+from financas import api, db, nuvem, regras, servidor
 
 RAIZ = Path(__file__).resolve().parent.parent
-HOJE = date.today()
+HOJE = regras.hoje()
 MES = HOJE.isoformat()[:7]
 ONTEM = (HOJE - timedelta(days=1)).isoformat()
 

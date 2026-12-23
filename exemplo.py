@@ -6,7 +6,6 @@ O programa copia esse arquivo na primeira vez em que abre com a pasta de dados v
 import random
 import sys
 from contextlib import closing
-from datetime import date
 from pathlib import Path
 
 from financas import db, regras
@@ -47,7 +46,7 @@ def inserir(conn, tabela, **campos):
 
 
 def criar(saida=SAIDA, hoje=None):
-    hoje = hoje or date.today()
+    hoje = hoje or regras.hoje()
     atual = hoje.isoformat()[:7]
     sorteio = random.Random(42)  # sempre os mesmos números
 
