@@ -91,7 +91,7 @@ As 12 telas também passaram no axe-core, no computador e no celular, sem falhas
 
 ## Uso de IA
 
-O código foi escrito com o Claude Code, sob minha direção.
+Usei o Claude Code como ferramenta de desenvolvimento.
 
 ## Autor
 
